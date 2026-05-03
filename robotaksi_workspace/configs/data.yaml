@@ -1,0 +1,17 @@
+# YOLO Veri Seti Konfigürasyon Dosyası - TEKNOFEST Robotaksi Engel Tespiti
+
+# TODO: [KULLANICI MÜDAHALESİ] Aşağıdaki yolu kendi sisteminize göre güncelleyin.
+# Windows örneği: C:/Users/kullanici/Desktop/TEKNOFEST/robotaksi_workspace/datasets/robotaksi_yolo
+# Linux örneği:   /home/kullanici/robotaksi_workspace/datasets/robotaksi_yolo
+path: ../datasets/robotaksi_yolo
+
+train: images/train
+val:   images/val
+
+# Sınıf sayısı
+nc: 3
+
+names:
+  0: cone    # tüm dubalar (renk fark etmeksizin)
+  1: araba   # araç engeli (car)
+  2: person  # yaya

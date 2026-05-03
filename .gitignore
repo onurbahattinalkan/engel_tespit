@@ -1,0 +1,25 @@
+# Veri setleri
+robotaksi_workspace/datasets/raw_data/
+robotaksi_workspace/datasets/robotaksi_yolo/
+
+# Zip dosyaları
+*.zip
+
+# Eğitim çıktıları
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Model ağırlıkları
+*.pt
+*.engine
+*.onnx
+
+# Sistem
+.DS_Store
+Thumbs.db

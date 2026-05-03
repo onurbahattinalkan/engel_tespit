@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Force -Path \"robotaksi_workspace\\\\datasets\\\\raw_data\")",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Force -Path \"robotaksi_workspace\\\\datasets\\\\robotaksi_yolo\\\\images\\\\train\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"robotaksi_workspace\\\\datasets\\\\robotaksi_yolo\\\\images\\\\val\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"robotaksi_workspace\\\\datasets\\\\robotaksi_yolo\\\\labels\\\\train\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"robotaksi_workspace\\\\datasets\\\\robotaksi_yolo\\\\labels\\\\val\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"robotaksi_workspace\\\\scripts\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"robotaksi_workspace\\\\configs\")",
+      "Bash(New-Item -ItemType File -Force -Path \"robotaksi_workspace\\\\datasets\\\\raw_data\\\\.gitkeep\")",
+      "Bash(New-Item -ItemType File -Force -Path \"robotaksi_workspace\\\\datasets\\\\robotaksi_yolo\\\\images\\\\train\\\\.gitkeep\")",
+      "Bash(New-Item -ItemType File -Force -Path \"robotaksi_workspace\\\\datasets\\\\robotaksi_yolo\\\\images\\\\val\\\\.gitkeep\")",
+      "Bash(New-Item -ItemType File -Force -Path \"robotaksi_workspace\\\\datasets\\\\robotaksi_yolo\\\\labels\\\\train\\\\.gitkeep\")",
+      "Bash(New-Item -ItemType File -Force -Path \"robotaksi_workspace\\\\datasets\\\\robotaksi_yolo\\\\labels\\\\val\\\\.gitkeep\")",
+      "Bash(Write-Output \"Dizinler olusturuldu.\")",
+      "PowerShell(Get-ChildItem -Recurse -Path \"robotaksi_workspace\" | Select-Object FullName | ForEach-Object { $_.FullName.Replace\\(\\(Get-Location\\).Path + \"\\\\robotaksi_workspace\\\\\", \"\"\\) })",
+      "Bash(Get-ChildItem *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\onurb\\\\Desktop\\\\TEKNOFEST\\\\görüntü_isleme\\\\engel_tespit\\\\robotaksi_workspace\\\\datasets\\\\raw_data\\\\duba_1_teknofest\\\\\" | Select-Object Name, @{Name='Type'; Expression={if\\($_.PSIsContainer\\) {'Folder'} else {'File'}}})",
+      "Bash(python _convert_dataset.py)",
+      "Bash(Remove-Item *)",
+      "PowerShell(Get-Content *)",
+      "Bash(python _convert_araba.py)",
+      "PowerShell(pip *)",
+      "PowerShell(python -c \"import ultralytics; print\\('ultralytics:', ultralytics.__version__\\)\")"
+    ]
+  }
+}
